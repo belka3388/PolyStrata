@@ -1,3 +1,5 @@
+**Русский** · [English](README.en.md)
+
 # PolyStrata — запуск Qwen4-35B-A3B на GTX 1060 6 GB (`sm_61`)
 
 Форк [simplexai-labs/PolyStrata](https://github.com/simplexai-labs/PolyStrata) с готовым рецептом, конфигом и скриптом сборки `strata-poly` для старых карт **NVIDIA Pascal (`sm_61`)** на примере **GTX 1060 6 GB**.
@@ -24,7 +26,7 @@
 
 ## Материалы в этом форке
 
-- **Статья, замеры и полная пошаговая инструкция (включая `systemd`):** [`docs/GTX1060_QWEN4_MMQ.md`](docs/GTX1060_QWEN4_MMQ.md)
+- **Статья, замеры и полная пошаговая инструкция (включая `systemd`):** [`docs/GTX1060_QWEN4_MMQ.md`](docs/GTX1060_QWEN4_MMQ.md) ([English](docs/GTX1060_QWEN4_MMQ.en.md))
 - **Скрипт сборки `sm_61` + `STRATA_POLY_MMQ=ON`:** [`tools/build_sm61_mmq.sh`](tools/build_sm61_mmq.sh)
 - **Рабочий шаблон конфига (профиль B6):** [`terminal/examples/strata-qwen4-gtx1060-b6.json`](terminal/examples/strata-qwen4-gtx1060-b6.json)
 - **Документация апстрима PolyStrata:** [`docs/OLDER_GPUS.md`](docs/OLDER_GPUS.md), [`docs/INSTALL.md`](docs/INSTALL.md), [`docs/models/qwen4.md`](docs/models/qwen4.md)
